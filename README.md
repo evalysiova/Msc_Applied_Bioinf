@@ -19,5 +19,5 @@ BacORF is a package that facilitates the detection of prokaryotic, bacterial-lik
 
 Presently, the directory specifically includes:
 - `BacORF_functions.R` : A R script that includes the total of seven functions of the package.
-- `example.R`: A R script that tests the package on a E. coli gene.
+- `example.R`: A R script that tests the package on an E. coli gene.
 - `README.md`: A file that describes the functions of BacORF.
